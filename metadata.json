@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Stack Sort Simulator",
+  "description": "A visual puzzle game simulating the Stack data structure. Arrange the numbers to match the target sequence using Push and Pop operations.",
+  "requestFramePermissions": []
+}
